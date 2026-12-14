@@ -1,0 +1,29 @@
+FrodescenceChecker-src/src/A/MainForm.cs(58,19): warning CS0649: Field 'MainForm.NestedType_11_B.Field_45_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/TextNormalizer.cs(24,37): warning CS0649: Field 'JmdScanner.NestedType_25_A.Field_98_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/MainForm.cs(27,37): warning CS0649: Field 'MainForm.NestedType_10_a.Field_43_a' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/MainForm.cs(208,26): warning CS0649: Field 'MainForm.NestedType_18_E.Field_62_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/MainForm.cs(23,30): warning CS0649: Field 'MainForm.NestedType_10_a.Field_41_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/MainForm.cs(69,31): warning CS0649: Field 'MainForm.NestedType_13_b.Field_50_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/MainForm.cs(181,19): warning CS0649: Field 'MainForm.NestedType_17_d.Field_59_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/MainForm.cs(56,17): warning CS0649: Field 'MainForm.NestedType_11_B.Field_44_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/MainForm.cs(168,17): warning CS0649: Field 'MainForm.NestedType_16_D.Field_57_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/MainForm.cs(154,27): warning CS0649: Field 'MainForm.NestedType_15_c.Field_56_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/PowerShellScanner.cs(23,21): warning CS0649: Field 'PowerShellScanner.NestedType_6_A.Field_6_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/TextNormalizer.cs(28,37): warning CS0649: Field 'JmdScanner.NestedType_25_A.Field_100_a' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/TextNormalizer.cs(22,24): warning CS0649: Field 'JmdScanner.NestedType_25_A.Field_97_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/PowerShellScanner.cs(21,36): warning CS0649: Field 'PowerShellScanner.NestedType_6_A.Field_5_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/NestedType_34_F.cs(30,43): warning CS0649: Field 'NestedType_34_F.Field_134_a' is never assigned to, and will always have its default value
+FrodescenceChecker-src/src/A/MainForm.cs(206,24): warning CS0649: Field 'MainForm.NestedType_18_E.Field_61_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/TextNormalizer.cs(26,35): warning CS0649: Field 'JmdScanner.NestedType_25_A.Field_99_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/NestedType_34_F.cs(28,43): warning CS0649: Field 'NestedType_34_F.Field_133_A' is never assigned to, and will always have its default value
+FrodescenceChecker-src/src/A/PowerShellScanner.cs(39,17): warning CS0649: Field 'PowerShellScanner.NestedType_7_a.Field_7_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/TextNormalizer.cs(18,17): warning CS0649: Field 'JmdScanner.NestedType_25_A.Field_95_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/MainForm.cs(25,37): warning CS0649: Field 'MainForm.NestedType_10_a.Field_42_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/MainForm.cs(170,26): warning CS0649: Field 'MainForm.NestedType_16_D.Field_58_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/MainForm.cs(112,26): warning CS0649: Field 'MainForm.NestedType_14_C.Field_52_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/NestedType_34_F.cs(24,43): warning CS0649: Field 'NestedType_34_F.Field_131_A' is never assigned to, and will always have its default value
+FrodescenceChecker-src/src/A/MainForm.cs(183,35): warning CS0649: Field 'MainForm.NestedType_17_d.Field_60_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/MainForm.cs(148,19): warning CS0649: Field 'MainForm.NestedType_15_c.Field_53_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/MainForm.cs(152,17): warning CS0649: Field 'MainForm.NestedType_15_c.Field_55_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/MainForm.cs(71,19): warning CS0649: Field 'MainForm.NestedType_13_b.Field_51_A' is never assigned to, and will always have its default value null
+FrodescenceChecker-src/src/A/NestedType_34_F.cs(26,43): warning CS0649: Field 'NestedType_34_F.Field_132_A' is never assigned to, and will always have its default value

@@ -1,0 +1,22 @@
+[
+  {
+    "name": "detector.ps1",
+    "size": 21042,
+    "sha256": "2504baf396853227976b9126b0673a5562d476610417926173b619fbc9cde7fb"
+  },
+  {
+    "name": "portrait",
+    "size": 33661,
+    "sha256": "1411abf5a1ab451a4a5c44899d4330ccc7d1387d3c72a0c233a067edd018c86f"
+  },
+  {
+    "name": "kittens.png",
+    "size": 1851817,
+    "sha256": "21b6e63a9a73946db795f835a8a9e0412a28824774bbc4aeada86d710b04ff19"
+  },
+  {
+    "name": "toolkits.zip",
+    "size": 58672538,
+    "sha256": "c806f34e8352cc6da84c2dd0dea7074afd66449421e94c1250c40e5dbf18371e"
+  }
+]

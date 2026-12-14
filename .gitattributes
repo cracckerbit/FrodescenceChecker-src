@@ -1,0 +1,9 @@
+* text=auto
+*.cs text eol=lf
+*.ps1 text eol=lf
+*.exe binary
+*.zip binary
+*.png binary
+*.ico binary
+resources/detector.ps1 binary
+resources/portrait binary

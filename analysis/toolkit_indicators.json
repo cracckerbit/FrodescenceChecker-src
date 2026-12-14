@@ -1,0 +1,187 @@
+[
+  {
+    "name": "Beta/Everything-1.5.0.1409a.x64-Setup.exe",
+    "strings_of_interest": [
+      "http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E",
+      "http://cacerts.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crt0",
+      "http://cacerts.digicert.com/DigiCertTrustedG4TimeStampingRSA4096SHA2562025CA1.crt0_",
+      "http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C",
+      "http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0",
+      "http://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0S",
+      "http://crl3.digicert.com/DigiCertTrustedG4TimeStampingRSA4096SHA2562025CA1.crl0",
+      "http://crl3.digicert.com/DigiCertTrustedRootG4.crl0",
+      "http://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0",
+      "http://ocsp.digicert.com0A",
+      "http://ocsp.digicert.com0C",
+      "http://ocsp.digicert.com0\\",
+      "http://ocsp.digicert.com0]",
+      "http://schemas.microsoft.com/SMI/2005/WindowsSettings",
+      "http://www.digicert.com/CPS0"
+    ]
+  },
+  {
+    "name": "Beta/JournalTrace.exe",
+    "strings_of_interest": [
+      "http://schemas.microsoft.com/SMI/2005/WindowsSettings",
+      "https://github.com/",
+      "https://github.com/ponei/JournalTrace",
+      "https://www.dreamincode.net/",
+      "https://www.youtube.com/"
+    ]
+  },
+  {
+    "name": "Beta/shellbag_analyzer_cleaner.exe",
+    "strings_of_interest": [
+      "SetWindowsHookEx",
+      "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "http://crl.comodoca.com/AAACertificateServices.crl04",
+      "http://crl.sectigo.com/SectigoPublicCodeSigningCAR36.crl0y",
+      "http://crl.sectigo.com/SectigoPublicCodeSigningRootR46.crl0{",
+      "http://crl.sectigo.com/SectigoPublicTimeStampingCAR36.crl0z",
+      "http://crl.sectigo.com/SectigoPublicTimeStampingRootR46.crl0|",
+      "http://crl.usertrust.com/USERTrustRSACertificationAuthority.crl05",
+      "http://crt.sectigo.com/SectigoPublicCodeSigningCAR36.crt0#",
+      "http://crt.sectigo.com/SectigoPublicCodeSigningRootR46.p7c0#",
+      "http://crt.sectigo.com/SectigoPublicTimeStampingCAR36.crt0#",
+      "http://crt.sectigo.com/SectigoPublicTimeStampingRootR46.p7c0#",
+      "http://ocsp.comodoca.com0",
+      "http://ocsp.sectigo.com0",
+      "http://ocsp.usertrust.com0",
+      "http://schemas.microsoft.com/SMI/2005/WindowsSettings",
+      "http://www.privazer.com",
+      "http://www.privazer.com/download-shellbag-analyzer-shellbag-cleaner.php",
+      "https://sectigo.com/CPS0",
+      "https://www.privazer.com0"
+    ]
+  },
+  {
+    "name": "Beta/usbdrivelog.zip!/USBDriveLog.exe",
+    "strings_of_interest": [
+      "http://schemas.microsoft.com/SMI/2005/WindowsSettings",
+      "https://www.nirsoft.net/"
+    ]
+  },
+  {
+    "name": "Gamma/InjGen.exe",
+    "strings_of_interest": [
+      "IsDebuggerPresent"
+    ]
+  },
+  {
+    "name": "Gamma/luyten-0.5.4.exe",
+    "strings_of_interest": [
+      "http://java.com/download"
+    ]
+  },
+  {
+    "name": "Gamma/PathsParser.exe",
+    "strings_of_interest": [
+      "IsDebuggerPresent",
+      "http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E",
+      "http://cacerts.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crt0",
+      "http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C",
+      "http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0",
+      "http://crl3.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crl0",
+      "http://crl3.digicert.com/DigiCertTrustedRootG4.crl0",
+      "http://ocsp.digicert.com0A",
+      "http://ocsp.digicert.com0C",
+      "http://ocsp.digicert.com0X"
+    ]
+  },
+  {
+    "name": "Omega/BamDeletedKeys.exe",
+    "strings_of_interest": [
+      "CryptUnprotectData",
+      "WriteProcessMemory"
+    ]
+  },
+  {
+    "name": "Omega/browserdownloadsview-x64.zip!/BrowserDownloadsView.exe",
+    "strings_of_interest": [
+      "http://schemas.microsoft.com/SMI/2005/WindowsSettings",
+      "https://www.nirsoft.net/",
+      "https://www.virustotal.com/#/file/%s/detection"
+    ]
+  },
+  {
+    "name": "Omega/browserdownloadsview.zip!/BrowserDownloadsView.exe",
+    "strings_of_interest": [
+      "http://schemas.microsoft.com/SMI/2005/WindowsSettings",
+      "https://www.nirsoft.net/",
+      "https://www.virustotal.com/#/file/%s/detection"
+    ]
+  },
+  {
+    "name": "Omega/jmd.exe",
+    "strings_of_interest": [
+      "IsDebuggerPresent",
+      "cmd.exe"
+    ]
+  },
+  {
+    "name": "Omega/lastactivityview.zip!/LastActivityView.exe",
+    "strings_of_interest": [
+      "http://crl.sectigo.com/SectigoRSACodeSigningCA.crl0s",
+      "http://crl.sectigo.com/SectigoRSATimeStampingCA.crl0t",
+      "http://crl.usertrust.com/USERTrustRSACertificationAuthority.crl0v",
+      "http://crt.sectigo.com/SectigoRSACodeSigningCA.crt0#",
+      "http://crt.sectigo.com/SectigoRSATimeStampingCA.crt0#",
+      "http://crt.usertrust.com/USERTrustRSAAddTrustCA.crt0%",
+      "http://ocsp.sectigo.com0",
+      "http://ocsp.usertrust.com0",
+      "http://www.nirsoft.net/",
+      "https://sectigo.com/CPS0",
+      "https://sectigo.com/CPS0C"
+    ]
+  },
+  {
+    "name": "Omega/pv++.exe",
+    "strings_of_interest": []
+  },
+  {
+    "name": "Omega/systeminformer-build-canary-setup.exe",
+    "strings_of_interest": [
+      "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E",
+      "http://cacerts.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crt0",
+      "http://cacerts.digicert.com/DigiCertTrustedG4TimeStampingRSA4096SHA2562025CA1.crt0_",
+      "http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C",
+      "http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0",
+      "http://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0S",
+      "http://crl3.digicert.com/DigiCertTrustedG4TimeStampingRSA4096SHA2562025CA1.crl0",
+      "http://crl3.digicert.com/DigiCertTrustedRootG4.crl0",
+      "http://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0",
+      "http://ocsp.digicert.com0A",
+      "http://ocsp.digicert.com0C",
+      "http://ocsp.digicert.com0\\",
+      "http://ocsp.digicert.com0]",
+      "http://schemas.microsoft.com/SMI/2005/WindowsSettings",
+      "http://schemas.microsoft.com/SMI/2011/WindowsSettings",
+      "http://schemas.microsoft.com/SMI/2016/WindowsSettings",
+      "http://schemas.microsoft.com/SMI/2019/WindowsSettings",
+      "http://schemas.microsoft.com/SMI/2020/WindowsSettings",
+      "http://www.digicert.com/CPS0",
+      "https://system-informer.com/"
+    ]
+  },
+  {
+    "name": "Omega/userassistview.zip!/UserAssistView.exe",
+    "strings_of_interest": []
+  },
+  {
+    "name": "Omega/WinPrefetchView.exe",
+    "strings_of_interest": [
+      "http://crl.sectigo.com/SectigoRSACodeSigningCA.crl0s",
+      "http://crl.sectigo.com/SectigoRSATimeStampingCA.crl0t",
+      "http://crl.usertrust.com/USERTrustRSACertificationAuthority.crl0v",
+      "http://crt.sectigo.com/SectigoRSACodeSigningCA.crt0#",
+      "http://crt.sectigo.com/SectigoRSATimeStampingCA.crt0#",
+      "http://crt.usertrust.com/USERTrustRSAAddTrustCA.crt0%",
+      "http://ocsp.sectigo.com0",
+      "http://ocsp.usertrust.com0",
+      "http://www.nirsoft.net/",
+      "https://sectigo.com/CPS0C",
+      "https://sectigo.com/CPS0D"
+    ]
+  }
+]

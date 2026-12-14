@@ -1,0 +1,17 @@
+{
+  "original": {
+    "size": 60891136,
+    "sha256": "e321e01c9052b767fdeae8ea0a4b255ceb4feb0c4c79882c8aad6f1b4406ac15"
+  },
+  "rebuilt": {
+    "size": 60886016,
+    "sha256": "82037c25ec47f3277d3a968dd9de278fb6ba5ae5185bdf2b6d0aa428096edab3"
+  },
+  "compiler": "Roslyn 4.12.0, C# 12; .NET Framework 4.8 references; PowerShell 5 reference assemblies 1.1.0",
+  "compile_errors": 0,
+  "compile_warnings": 29,
+  "execution_tested": false,
+  "original_or_embedded_executed": false,
+  "github_actions_executed": false,
+  "all_embedded_resources_byte_identical": true
+}
